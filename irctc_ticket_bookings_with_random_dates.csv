@@ -1,0 +1,301 @@
+booking_id,from_station,to_station,class,ticket_fare,booking_status,payment_mode,booking_date,travel_date
+1,Chennai,Kolkata,2A,1153,Confirmed,Debit Card,2023-11-24,2023-12-02
+2,Kolkata,Hyderabad,Sleeper,2568,WL,UPI,2023-02-22,2023-04-07
+3,Bangalore,Bangalore,Sleeper,2448,Confirmed,Net Banking,2023-01-16,2023-01-22
+4,Hyderabad,Mumbai,Sleeper,3258,Confirmed,Net Banking,2023-04-23,2023-05-22
+5,Bangalore,Bangalore,2A,568,Confirmed,Net Banking,2023-06-24,2023-07-12
+6,Mumbai,Hyderabad,2A,3455,Confirmed,Net Banking,2023-02-19,2023-03-14
+7,Delhi,Chennai,2A,2724,Cancelled,Credit Card,2023-10-02,2023-10-10
+8,Kolkata,Chennai,Sleeper,2858,Confirmed,Credit Card,2023-10-23,2023-11-05
+9,Chennai,Delhi,2A,2007,Cancelled,Credit Card,2023-02-10,2023-02-25
+10,Mumbai,Bangalore,2A,3024,Cancelled,UPI,2023-03-25,2023-04-18
+11,Bangalore,Hyderabad,3A,819,WL,Net Banking,2023-11-08,2023-12-19
+12,Kolkata,Hyderabad,3A,2954,WL,UPI,2023-05-19,2023-06-29
+13,Mumbai,Delhi,2A,421,Confirmed,Credit Card,2023-04-28,2023-05-01
+14,Delhi,Delhi,1A,735,WL,Debit Card,2023-04-19,2023-05-31
+15,Hyderabad,Mumbai,1A,2540,WL,Credit Card,2023-05-07,2023-06-12
+16,Hyderabad,Delhi,Sleeper,3245,Confirmed,UPI,2023-04-23,2023-05-02
+17,Bangalore,Kolkata,1A,2592,Confirmed,Net Banking,2023-03-20,2023-04-30
+18,Delhi,Hyderabad,2A,2416,Confirmed,UPI,2023-07-15,2023-08-23
+19,Mumbai,Kolkata,2A,606,WL,Net Banking,2023-12-16,2024-01-20
+20,Chennai,Kolkata,2A,2200,Confirmed,UPI,2023-03-22,2023-04-21
+21,Kolkata,Hyderabad,3A,776,WL,Debit Card,2023-11-17,2023-12-07
+22,Chennai,Hyderabad,2A,2151,Confirmed,UPI,2023-10-04,2023-11-07
+23,Bangalore,Chennai,3A,2473,Confirmed,UPI,2023-07-05,2023-07-25
+24,Hyderabad,Bangalore,3A,2852,WL,Debit Card,2023-09-06,2023-09-11
+25,Hyderabad,Delhi,3A,2358,Cancelled,Debit Card,2023-05-16,2023-06-19
+26,Delhi,Kolkata,2A,1944,Cancelled,Net Banking,2024-01-01,2024-01-21
+27,Bangalore,Chennai,2A,236,Cancelled,Debit Card,2023-03-03,2023-03-19
+28,Chennai,Chennai,Sleeper,1087,Confirmed,UPI,2023-10-29,2023-11-13
+29,Hyderabad,Bangalore,2A,2890,WL,Debit Card,2023-06-19,2023-06-24
+30,Kolkata,Hyderabad,1A,1145,WL,Net Banking,2023-10-04,2023-10-13
+31,Chennai,Kolkata,1A,1601,WL,Net Banking,2023-04-08,2023-04-15
+32,Kolkata,Kolkata,Sleeper,398,WL,Credit Card,2023-08-28,2023-09-01
+33,Bangalore,Bangalore,1A,724,WL,Debit Card,2023-02-25,2023-03-13
+34,Bangalore,Chennai,1A,3459,Cancelled,UPI,2023-05-23,2023-06-22
+35,Hyderabad,Chennai,Sleeper,3236,Confirmed,Debit Card,2023-01-26,2023-03-09
+36,Delhi,Bangalore,1A,390,Confirmed,Net Banking,2023-07-28,2023-08-29
+37,Mumbai,Delhi,2A,1882,Cancelled,Net Banking,2023-01-02,2023-01-27
+38,Mumbai,Bangalore,Sleeper,2522,Cancelled,UPI,2023-03-21,2023-04-03
+39,Chennai,Hyderabad,1A,2209,Cancelled,Debit Card,2023-06-10,2023-06-14
+40,Chennai,Bangalore,Sleeper,2587,Confirmed,Debit Card,2023-01-30,2023-03-04
+41,Hyderabad,Bangalore,Sleeper,2686,Confirmed,Net Banking,2023-07-26,2023-08-03
+42,Hyderabad,Hyderabad,2A,1218,Confirmed,Credit Card,2023-12-03,2024-01-10
+43,Delhi,Bangalore,2A,2022,WL,UPI,2023-05-03,2023-05-20
+44,Hyderabad,Hyderabad,Sleeper,450,Cancelled,Debit Card,2023-01-05,2023-02-04
+45,Bangalore,Mumbai,Sleeper,1150,WL,Credit Card,2023-09-17,2023-10-04
+46,Hyderabad,Kolkata,2A,2655,Cancelled,UPI,2023-03-22,2023-04-20
+47,Mumbai,Kolkata,Sleeper,700,WL,UPI,2023-12-08,2024-01-13
+48,Bangalore,Mumbai,2A,2627,Confirmed,Credit Card,2023-02-24,2023-04-01
+49,Kolkata,Mumbai,1A,1178,Confirmed,UPI,2023-04-15,2023-05-29
+50,Mumbai,Chennai,Sleeper,1516,Confirmed,Credit Card,2023-11-21,2023-12-19
+51,Hyderabad,Kolkata,1A,2447,Confirmed,UPI,2023-03-24,2023-04-22
+52,Bangalore,Hyderabad,Sleeper,1662,Cancelled,Debit Card,2023-02-08,2023-03-25
+53,Chennai,Mumbai,2A,3410,Confirmed,Credit Card,2023-08-09,2023-08-18
+54,Bangalore,Kolkata,Sleeper,1598,Cancelled,Net Banking,2023-04-18,2023-06-01
+55,Bangalore,Bangalore,3A,1838,Confirmed,Debit Card,2023-11-14,2023-11-24
+56,Kolkata,Kolkata,3A,1242,Confirmed,UPI,2023-06-20,2023-07-17
+57,Delhi,Bangalore,3A,3494,WL,Credit Card,2023-07-15,2023-07-18
+58,Bangalore,Chennai,3A,1782,WL,Credit Card,2023-06-06,2023-06-21
+59,Mumbai,Kolkata,1A,2933,Cancelled,Credit Card,2023-02-05,2023-02-23
+60,Mumbai,Bangalore,2A,306,Confirmed,Net Banking,2023-01-15,2023-01-23
+61,Delhi,Hyderabad,Sleeper,1727,Cancelled,Debit Card,2023-06-26,2023-07-17
+62,Kolkata,Delhi,Sleeper,2279,Cancelled,Debit Card,2023-05-11,2023-05-14
+63,Chennai,Kolkata,2A,2702,WL,UPI,2023-07-06,2023-08-03
+64,Mumbai,Kolkata,1A,1486,WL,Credit Card,2023-06-03,2023-07-06
+65,Bangalore,Delhi,1A,2924,Cancelled,Debit Card,2023-10-11,2023-10-20
+66,Mumbai,Delhi,Sleeper,1394,WL,Debit Card,2023-11-12,2023-12-19
+67,Hyderabad,Kolkata,2A,2054,WL,Net Banking,2023-08-09,2023-09-16
+68,Hyderabad,Delhi,3A,2848,Confirmed,Credit Card,2023-12-12,2023-12-26
+69,Kolkata,Hyderabad,2A,532,Confirmed,Credit Card,2023-09-21,2023-11-03
+70,Bangalore,Chennai,Sleeper,1152,WL,UPI,2023-04-26,2023-05-09
+71,Kolkata,Hyderabad,3A,3092,Cancelled,Net Banking,2023-08-22,2023-09-18
+72,Bangalore,Bangalore,Sleeper,3225,Confirmed,Net Banking,2023-09-11,2023-10-07
+73,Kolkata,Hyderabad,1A,355,Cancelled,Debit Card,2023-04-23,2023-05-05
+74,Bangalore,Delhi,2A,3243,WL,Net Banking,2023-03-04,2023-04-03
+75,Bangalore,Kolkata,1A,1993,WL,Debit Card,2023-10-08,2023-11-06
+76,Hyderabad,Delhi,3A,1274,WL,UPI,2023-11-23,2023-12-11
+77,Bangalore,Mumbai,2A,1459,Cancelled,UPI,2024-01-01,2024-01-20
+78,Bangalore,Delhi,3A,3043,Confirmed,UPI,2023-03-12,2023-03-22
+79,Mumbai,Hyderabad,1A,1853,Confirmed,Debit Card,2023-08-01,2023-08-28
+80,Hyderabad,Kolkata,Sleeper,3285,Cancelled,Net Banking,2023-08-04,2023-08-29
+81,Mumbai,Mumbai,1A,1866,Cancelled,Debit Card,2023-09-02,2023-09-03
+82,Mumbai,Delhi,1A,268,WL,Credit Card,2023-09-07,2023-09-22
+83,Delhi,Kolkata,3A,2064,Confirmed,UPI,2023-12-09,2024-01-22
+84,Hyderabad,Kolkata,Sleeper,493,Cancelled,Net Banking,2023-07-21,2023-08-28
+85,Bangalore,Chennai,2A,1702,WL,Debit Card,2023-03-11,2023-04-10
+86,Mumbai,Delhi,2A,3230,WL,Credit Card,2023-08-21,2023-09-11
+87,Chennai,Kolkata,Sleeper,1583,Confirmed,UPI,2023-02-11,2023-03-14
+88,Chennai,Bangalore,3A,233,Cancelled,Debit Card,2023-11-30,2023-12-03
+89,Delhi,Kolkata,Sleeper,2460,Confirmed,Net Banking,2023-05-03,2023-05-12
+90,Mumbai,Bangalore,Sleeper,3335,Confirmed,Credit Card,2023-12-25,2024-01-11
+91,Chennai,Mumbai,1A,1774,Cancelled,Debit Card,2023-02-25,2023-04-04
+92,Kolkata,Kolkata,3A,567,Cancelled,Credit Card,2023-02-08,2023-03-18
+93,Chennai,Hyderabad,Sleeper,1572,Cancelled,Net Banking,2023-12-17,2024-01-25
+94,Chennai,Hyderabad,2A,201,WL,Net Banking,2023-12-05,2023-12-29
+95,Mumbai,Kolkata,1A,3047,Confirmed,Net Banking,2023-02-24,2023-03-24
+96,Kolkata,Mumbai,1A,2054,WL,Credit Card,2023-04-01,2023-05-05
+97,Chennai,Mumbai,1A,1148,WL,Net Banking,2023-06-15,2023-07-01
+98,Delhi,Mumbai,3A,2147,Confirmed,Credit Card,2023-06-22,2023-06-24
+99,Mumbai,Hyderabad,2A,2426,Confirmed,Debit Card,2023-05-13,2023-06-04
+100,Kolkata,Delhi,1A,2424,Confirmed,Net Banking,2023-02-13,2023-03-01
+101,Delhi,Chennai,Sleeper,1355,Confirmed,Net Banking,2023-11-27,2023-12-29
+102,Mumbai,Kolkata,2A,2088,Cancelled,Credit Card,2023-12-21,2024-01-06
+103,Mumbai,Mumbai,1A,1259,WL,Credit Card,2023-08-06,2023-09-11
+104,Kolkata,Bangalore,2A,639,Cancelled,Debit Card,2023-04-29,2023-05-07
+105,Kolkata,Delhi,2A,3117,Cancelled,Credit Card,2023-04-09,2023-04-23
+106,Mumbai,Bangalore,2A,884,WL,UPI,2023-02-21,2023-03-06
+107,Bangalore,Mumbai,Sleeper,373,Cancelled,Credit Card,2023-12-29,2024-02-02
+108,Kolkata,Delhi,Sleeper,200,Cancelled,Credit Card,2023-12-24,2024-01-02
+109,Delhi,Mumbai,3A,360,WL,Net Banking,2023-08-29,2023-09-29
+110,Delhi,Delhi,Sleeper,2513,Cancelled,UPI,2023-02-28,2023-03-05
+111,Hyderabad,Mumbai,Sleeper,1166,Confirmed,Net Banking,2023-03-19,2023-03-29
+112,Hyderabad,Bangalore,1A,1995,WL,Credit Card,2023-11-07,2023-12-16
+113,Mumbai,Hyderabad,Sleeper,2647,Cancelled,UPI,2023-10-29,2023-11-26
+114,Bangalore,Mumbai,Sleeper,793,Confirmed,Debit Card,2023-04-17,2023-05-28
+115,Bangalore,Chennai,1A,1995,Cancelled,Net Banking,2023-10-10,2023-10-15
+116,Bangalore,Mumbai,2A,3029,WL,UPI,2023-05-30,2023-06-02
+117,Mumbai,Kolkata,3A,1891,Confirmed,Debit Card,2023-12-18,2024-01-02
+118,Mumbai,Bangalore,Sleeper,394,Confirmed,Credit Card,2023-11-28,2023-12-08
+119,Mumbai,Delhi,Sleeper,2069,Cancelled,Credit Card,2023-11-01,2023-12-08
+120,Mumbai,Hyderabad,1A,1943,Confirmed,UPI,2023-12-25,2024-01-20
+121,Hyderabad,Mumbai,Sleeper,524,Confirmed,UPI,2023-08-10,2023-08-31
+122,Hyderabad,Chennai,3A,2077,Cancelled,Net Banking,2023-12-11,2023-12-29
+123,Hyderabad,Delhi,1A,523,WL,Credit Card,2023-05-23,2023-06-04
+124,Mumbai,Kolkata,Sleeper,808,WL,Net Banking,2023-07-29,2023-08-20
+125,Mumbai,Kolkata,1A,3482,Cancelled,UPI,2023-12-22,2024-01-23
+126,Mumbai,Mumbai,2A,624,WL,UPI,2023-08-21,2023-08-27
+127,Delhi,Delhi,Sleeper,918,Cancelled,Credit Card,2023-12-03,2024-01-07
+128,Kolkata,Delhi,Sleeper,983,WL,Debit Card,2023-11-15,2023-12-17
+129,Kolkata,Delhi,Sleeper,268,Cancelled,Debit Card,2023-05-28,2023-06-26
+130,Mumbai,Hyderabad,Sleeper,2412,WL,UPI,2023-12-30,2024-01-10
+131,Delhi,Chennai,3A,2191,Cancelled,Credit Card,2023-04-26,2023-05-04
+132,Delhi,Delhi,1A,1148,WL,Debit Card,2023-09-18,2023-10-06
+133,Hyderabad,Hyderabad,3A,435,WL,Net Banking,2023-07-16,2023-07-29
+134,Mumbai,Chennai,2A,3123,WL,Net Banking,2023-06-24,2023-07-27
+135,Hyderabad,Delhi,2A,1511,Cancelled,Net Banking,2023-03-18,2023-04-16
+136,Bangalore,Kolkata,3A,2492,WL,Debit Card,2023-08-22,2023-09-12
+137,Mumbai,Kolkata,1A,3038,WL,Net Banking,2023-07-30,2023-08-02
+138,Bangalore,Delhi,Sleeper,667,Cancelled,Credit Card,2023-12-06,2024-01-17
+139,Chennai,Hyderabad,1A,212,Cancelled,Debit Card,2023-02-21,2023-03-22
+140,Bangalore,Chennai,1A,3351,WL,Credit Card,2023-07-29,2023-09-09
+141,Delhi,Kolkata,Sleeper,1495,Cancelled,Net Banking,2023-11-16,2023-12-31
+142,Kolkata,Delhi,Sleeper,2679,Confirmed,Debit Card,2023-06-12,2023-07-23
+143,Mumbai,Bangalore,Sleeper,1927,Confirmed,UPI,2023-11-20,2024-01-03
+144,Kolkata,Mumbai,Sleeper,338,WL,UPI,2023-08-16,2023-08-27
+145,Mumbai,Delhi,3A,1150,Cancelled,Net Banking,2023-05-31,2023-06-23
+146,Bangalore,Bangalore,3A,473,Cancelled,Net Banking,2023-10-17,2023-11-30
+147,Bangalore,Delhi,3A,1101,WL,Credit Card,2023-11-14,2023-12-28
+148,Kolkata,Chennai,1A,1328,Cancelled,Debit Card,2023-08-24,2023-09-10
+149,Mumbai,Hyderabad,2A,2767,WL,Credit Card,2023-02-07,2023-03-08
+150,Bangalore,Delhi,1A,586,Confirmed,Net Banking,2023-08-22,2023-09-11
+151,Hyderabad,Mumbai,2A,239,Cancelled,Net Banking,2023-10-20,2023-11-12
+152,Hyderabad,Kolkata,Sleeper,2633,Cancelled,Net Banking,2023-05-21,2023-05-22
+153,Hyderabad,Mumbai,3A,2757,Confirmed,Credit Card,2023-05-27,2023-06-11
+154,Kolkata,Bangalore,Sleeper,2720,Cancelled,UPI,2023-12-14,2024-01-26
+155,Chennai,Hyderabad,2A,3149,Confirmed,UPI,2023-06-08,2023-07-07
+156,Kolkata,Delhi,3A,972,Confirmed,Credit Card,2023-06-01,2023-06-22
+157,Mumbai,Bangalore,2A,2123,WL,Credit Card,2023-09-29,2023-11-01
+158,Chennai,Bangalore,3A,2920,Cancelled,Net Banking,2023-02-28,2023-03-30
+159,Chennai,Delhi,Sleeper,1233,Cancelled,UPI,2023-10-13,2023-11-06
+160,Kolkata,Kolkata,2A,2544,WL,Credit Card,2023-08-21,2023-09-14
+161,Bangalore,Delhi,Sleeper,2687,Cancelled,Credit Card,2023-02-25,2023-04-10
+162,Kolkata,Chennai,1A,3021,WL,Net Banking,2023-11-09,2023-11-24
+163,Chennai,Chennai,2A,2167,Confirmed,UPI,2023-03-01,2023-03-10
+164,Bangalore,Delhi,1A,1669,Cancelled,Net Banking,2023-05-01,2023-06-05
+165,Delhi,Kolkata,Sleeper,2154,Cancelled,Net Banking,2023-10-28,2023-11-07
+166,Kolkata,Mumbai,3A,1966,WL,Debit Card,2023-05-24,2023-05-27
+167,Kolkata,Mumbai,2A,398,WL,Credit Card,2023-07-05,2023-07-12
+168,Delhi,Chennai,3A,2778,Cancelled,UPI,2023-04-08,2023-04-16
+169,Bangalore,Bangalore,3A,431,Cancelled,Debit Card,2023-01-26,2023-02-17
+170,Bangalore,Mumbai,3A,3380,Cancelled,UPI,2023-10-28,2023-11-11
+171,Bangalore,Hyderabad,2A,3420,Confirmed,UPI,2023-05-22,2023-06-01
+172,Bangalore,Chennai,2A,3385,Confirmed,Credit Card,2023-12-05,2023-12-07
+173,Mumbai,Chennai,3A,3188,WL,UPI,2023-01-09,2023-01-21
+174,Delhi,Mumbai,Sleeper,2001,Cancelled,Debit Card,2023-02-02,2023-03-05
+175,Kolkata,Kolkata,2A,2026,Cancelled,UPI,2023-11-11,2023-11-14
+176,Delhi,Delhi,Sleeper,2158,Cancelled,Net Banking,2023-02-01,2023-03-04
+177,Mumbai,Hyderabad,3A,419,Confirmed,Credit Card,2023-02-07,2023-02-13
+178,Hyderabad,Hyderabad,2A,1710,Cancelled,Credit Card,2023-11-16,2023-12-27
+179,Hyderabad,Delhi,Sleeper,3398,Cancelled,UPI,2023-08-21,2023-09-23
+180,Hyderabad,Kolkata,3A,1911,WL,Debit Card,2023-12-02,2024-01-13
+181,Delhi,Delhi,1A,3138,Confirmed,Credit Card,2023-07-31,2023-08-22
+182,Kolkata,Mumbai,2A,775,Cancelled,Net Banking,2023-08-07,2023-08-28
+183,Chennai,Chennai,1A,545,Cancelled,Credit Card,2023-02-04,2023-02-10
+184,Chennai,Hyderabad,2A,2894,Confirmed,Net Banking,2023-03-08,2023-04-13
+185,Delhi,Kolkata,Sleeper,1328,Cancelled,Credit Card,2023-07-01,2023-08-13
+186,Hyderabad,Hyderabad,3A,783,Cancelled,Net Banking,2023-06-30,2023-07-07
+187,Mumbai,Hyderabad,2A,620,WL,Debit Card,2023-04-25,2023-05-02
+188,Hyderabad,Hyderabad,Sleeper,2644,Cancelled,Credit Card,2023-08-08,2023-09-13
+189,Mumbai,Kolkata,2A,1541,WL,UPI,2023-01-15,2023-01-27
+190,Hyderabad,Kolkata,1A,435,Confirmed,UPI,2023-04-03,2023-04-13
+191,Bangalore,Delhi,1A,2008,WL,Debit Card,2023-02-16,2023-03-22
+192,Kolkata,Mumbai,Sleeper,365,Confirmed,Debit Card,2023-07-09,2023-07-29
+193,Kolkata,Chennai,2A,1964,Cancelled,Net Banking,2023-11-13,2023-11-17
+194,Delhi,Delhi,2A,1032,Cancelled,UPI,2023-09-06,2023-10-15
+195,Chennai,Mumbai,1A,2308,Cancelled,Credit Card,2023-06-26,2023-07-24
+196,Delhi,Hyderabad,Sleeper,181,Confirmed,Credit Card,2023-01-24,2023-02-08
+197,Mumbai,Mumbai,2A,641,Confirmed,Net Banking,2023-04-19,2023-04-28
+198,Bangalore,Delhi,3A,2199,Cancelled,Credit Card,2023-08-09,2023-08-21
+199,Kolkata,Chennai,1A,226,WL,UPI,2023-02-06,2023-03-04
+200,Delhi,Hyderabad,1A,3056,Cancelled,Net Banking,2023-06-10,2023-07-17
+201,Delhi,Chennai,2A,853,Cancelled,Net Banking,2023-05-29,2023-06-06
+202,Chennai,Delhi,Sleeper,1146,WL,Net Banking,2023-12-20,2024-01-13
+203,Delhi,Mumbai,2A,1057,WL,Debit Card,2023-09-26,2023-10-02
+204,Kolkata,Chennai,3A,3329,WL,Credit Card,2023-02-09,2023-03-14
+205,Bangalore,Chennai,3A,1198,Confirmed,Debit Card,2023-11-27,2023-12-07
+206,Kolkata,Chennai,3A,3315,Cancelled,Net Banking,2023-11-05,2023-11-15
+207,Hyderabad,Delhi,2A,2719,WL,Debit Card,2023-08-26,2023-10-02
+208,Delhi,Delhi,2A,3411,WL,UPI,2023-08-14,2023-08-19
+209,Chennai,Mumbai,1A,2001,Confirmed,UPI,2023-06-30,2023-08-02
+210,Chennai,Kolkata,Sleeper,2669,Cancelled,Net Banking,2023-07-08,2023-07-27
+211,Hyderabad,Kolkata,Sleeper,1992,Cancelled,Debit Card,2023-08-25,2023-10-02
+212,Delhi,Hyderabad,3A,403,WL,UPI,2023-06-14,2023-07-23
+213,Hyderabad,Kolkata,3A,310,Confirmed,Net Banking,2023-06-25,2023-07-01
+214,Hyderabad,Hyderabad,3A,1640,WL,Credit Card,2023-08-13,2023-09-16
+215,Mumbai,Kolkata,Sleeper,3382,Cancelled,Credit Card,2023-07-18,2023-08-14
+216,Chennai,Hyderabad,1A,1313,WL,Debit Card,2023-02-03,2023-02-25
+217,Hyderabad,Kolkata,3A,1582,WL,Net Banking,2023-06-20,2023-06-26
+218,Kolkata,Chennai,2A,2439,WL,Credit Card,2023-03-08,2023-04-16
+219,Kolkata,Kolkata,Sleeper,2796,Cancelled,Net Banking,2023-03-07,2023-04-19
+220,Chennai,Mumbai,2A,888,Confirmed,Credit Card,2023-09-18,2023-10-12
+221,Bangalore,Bangalore,3A,466,WL,UPI,2023-09-06,2023-09-19
+222,Kolkata,Hyderabad,Sleeper,2861,WL,Debit Card,2023-09-17,2023-10-22
+223,Bangalore,Bangalore,3A,2987,Cancelled,Debit Card,2023-11-02,2023-11-27
+224,Delhi,Mumbai,3A,1969,Cancelled,Credit Card,2023-08-13,2023-08-16
+225,Hyderabad,Bangalore,2A,3462,WL,Debit Card,2023-08-18,2023-09-02
+226,Hyderabad,Delhi,1A,3301,WL,Net Banking,2023-07-08,2023-08-21
+227,Delhi,Bangalore,3A,3431,Cancelled,Debit Card,2023-09-15,2023-10-19
+228,Kolkata,Delhi,2A,2421,Confirmed,UPI,2023-05-09,2023-05-13
+229,Bangalore,Mumbai,1A,2252,Confirmed,Net Banking,2023-05-26,2023-06-01
+230,Delhi,Mumbai,Sleeper,1849,Confirmed,Net Banking,2023-02-16,2023-03-03
+231,Bangalore,Delhi,Sleeper,1685,Confirmed,UPI,2023-09-15,2023-10-09
+232,Kolkata,Kolkata,2A,3391,Confirmed,Debit Card,2023-06-13,2023-06-20
+233,Delhi,Kolkata,3A,3258,Cancelled,Net Banking,2023-01-20,2023-02-08
+234,Chennai,Chennai,Sleeper,1198,Confirmed,Debit Card,2023-08-18,2023-09-27
+235,Hyderabad,Delhi,Sleeper,3329,WL,Debit Card,2023-10-08,2023-11-16
+236,Chennai,Bangalore,1A,2767,Cancelled,Net Banking,2023-06-04,2023-06-12
+237,Delhi,Hyderabad,Sleeper,2738,Cancelled,Debit Card,2023-02-02,2023-02-10
+238,Delhi,Chennai,2A,1135,Cancelled,Net Banking,2023-03-15,2023-04-03
+239,Kolkata,Chennai,2A,427,Cancelled,UPI,2023-04-06,2023-05-19
+240,Chennai,Kolkata,1A,1679,WL,UPI,2023-07-19,2023-08-19
+241,Mumbai,Bangalore,Sleeper,3310,Cancelled,Credit Card,2023-07-02,2023-07-07
+242,Mumbai,Hyderabad,2A,3482,Cancelled,Debit Card,2023-03-10,2023-03-13
+243,Kolkata,Delhi,3A,3473,Confirmed,UPI,2023-12-17,2024-01-16
+244,Mumbai,Bangalore,Sleeper,3390,Confirmed,UPI,2023-08-23,2023-08-26
+245,Hyderabad,Delhi,1A,1187,Confirmed,Debit Card,2023-06-11,2023-07-01
+246,Chennai,Kolkata,2A,1269,Confirmed,Credit Card,2023-05-27,2023-06-19
+247,Kolkata,Delhi,1A,1538,Confirmed,Net Banking,2023-08-12,2023-09-07
+248,Mumbai,Hyderabad,2A,3431,Confirmed,Net Banking,2023-12-21,2024-01-22
+249,Hyderabad,Bangalore,2A,1465,Confirmed,UPI,2023-02-10,2023-03-10
+250,Mumbai,Mumbai,1A,2618,Cancelled,Net Banking,2023-06-17,2023-07-30
+251,Delhi,Mumbai,1A,323,Cancelled,Credit Card,2023-03-27,2023-05-11
+252,Mumbai,Kolkata,Sleeper,457,Cancelled,Net Banking,2023-11-11,2023-12-09
+253,Kolkata,Kolkata,3A,277,Confirmed,Net Banking,2023-07-06,2023-08-08
+254,Chennai,Bangalore,2A,1633,WL,UPI,2023-01-18,2023-01-27
+255,Kolkata,Delhi,2A,1673,WL,UPI,2023-11-06,2023-11-16
+256,Hyderabad,Mumbai,1A,1437,Cancelled,Credit Card,2023-10-21,2023-10-30
+257,Chennai,Kolkata,3A,2194,Cancelled,Net Banking,2023-05-08,2023-05-16
+258,Mumbai,Mumbai,1A,1028,Cancelled,Credit Card,2023-10-15,2023-10-23
+259,Bangalore,Chennai,3A,453,WL,Debit Card,2023-12-22,2024-01-23
+260,Chennai,Kolkata,2A,2885,WL,UPI,2024-01-01,2024-01-30
+261,Mumbai,Mumbai,3A,3065,Cancelled,Debit Card,2023-10-09,2023-11-13
+262,Bangalore,Chennai,3A,3394,Confirmed,Debit Card,2023-07-05,2023-08-07
+263,Mumbai,Hyderabad,2A,2064,Cancelled,Debit Card,2023-09-10,2023-09-12
+264,Chennai,Mumbai,1A,3086,Cancelled,Net Banking,2023-11-10,2023-11-16
+265,Delhi,Hyderabad,Sleeper,663,WL,UPI,2023-09-27,2023-10-24
+266,Kolkata,Hyderabad,2A,675,Cancelled,Debit Card,2023-08-19,2023-09-18
+267,Hyderabad,Chennai,Sleeper,2272,Confirmed,Credit Card,2023-03-08,2023-04-05
+268,Mumbai,Kolkata,3A,1567,Cancelled,Credit Card,2023-03-26,2023-04-06
+269,Bangalore,Kolkata,2A,662,Cancelled,Credit Card,2023-02-10,2023-02-27
+270,Chennai,Hyderabad,3A,2574,Cancelled,Debit Card,2023-11-11,2023-12-16
+271,Hyderabad,Kolkata,2A,2458,Confirmed,UPI,2023-03-29,2023-05-11
+272,Kolkata,Hyderabad,2A,2817,Confirmed,Net Banking,2023-02-11,2023-02-14
+273,Chennai,Delhi,2A,2779,WL,Net Banking,2023-11-13,2023-12-24
+274,Delhi,Mumbai,1A,448,Cancelled,UPI,2023-05-06,2023-06-19
+275,Delhi,Delhi,1A,985,WL,Debit Card,2023-03-22,2023-04-20
+276,Kolkata,Mumbai,1A,685,WL,UPI,2023-06-10,2023-07-01
+277,Delhi,Chennai,2A,1991,Confirmed,Debit Card,2023-06-13,2023-06-29
+278,Mumbai,Delhi,1A,1166,Confirmed,Credit Card,2023-02-19,2023-02-23
+279,Bangalore,Bangalore,1A,2258,WL,Net Banking,2023-10-23,2023-11-13
+280,Chennai,Chennai,1A,2220,WL,Debit Card,2023-06-07,2023-07-09
+281,Mumbai,Chennai,Sleeper,1302,WL,Net Banking,2023-04-21,2023-05-29
+282,Chennai,Chennai,1A,698,WL,Credit Card,2023-05-27,2023-07-01
+283,Chennai,Delhi,Sleeper,2485,Cancelled,Debit Card,2023-07-26,2023-08-19
+284,Mumbai,Chennai,1A,2215,WL,Credit Card,2023-07-05,2023-08-10
+285,Hyderabad,Chennai,3A,546,WL,Credit Card,2023-11-16,2023-12-30
+286,Mumbai,Bangalore,3A,2617,Cancelled,Net Banking,2023-06-23,2023-07-29
+287,Chennai,Chennai,3A,3072,WL,Net Banking,2023-09-14,2023-09-17
+288,Bangalore,Hyderabad,3A,1493,Cancelled,Credit Card,2023-09-23,2023-10-23
+289,Hyderabad,Kolkata,2A,2581,WL,Net Banking,2023-03-25,2023-04-20
+290,Mumbai,Delhi,Sleeper,1658,WL,UPI,2023-12-29,2024-02-04
+291,Mumbai,Kolkata,Sleeper,2594,WL,Credit Card,2023-08-02,2023-09-09
+292,Hyderabad,Bangalore,Sleeper,2540,WL,Debit Card,2023-12-02,2024-01-09
+293,Kolkata,Hyderabad,1A,755,Cancelled,Debit Card,2023-09-26,2023-11-06
+294,Kolkata,Chennai,3A,227,WL,Credit Card,2023-01-17,2023-02-23
+295,Delhi,Kolkata,3A,1830,Cancelled,Net Banking,2023-08-03,2023-08-13
+296,Hyderabad,Bangalore,2A,2862,WL,Net Banking,2023-02-01,2023-02-10
+297,Delhi,Hyderabad,2A,2387,WL,Credit Card,2023-06-10,2023-06-22
+298,Bangalore,Bangalore,2A,2435,WL,Debit Card,2023-11-09,2023-12-10
+299,Kolkata,Bangalore,1A,1448,WL,Credit Card,2023-06-02,2023-06-21
+300,Mumbai,Chennai,1A,1766,WL,Debit Card,2023-10-14,2023-11-01

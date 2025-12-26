@@ -1,0 +1,251 @@
+review_id,review_text,rating,review_date
+1,App is very slow,3,2023-05-29
+2,Booking experience was smooth,3,2024-01-01
+3,Worst app experience,4,2023-08-15
+4,Easy to use and convenient,5,2023-04-20
+5,Worst app experience,2,2023-05-19
+6,Easy to use and convenient,2,2023-02-25
+7,Easy to use and convenient,2,2023-01-26
+8,Booking experience was smooth,4,2023-01-27
+9,Great improvement in new version,1,2023-06-19
+10,Payment failed multiple times,1,2023-12-15
+11,Payment failed multiple times,4,2023-10-09
+12,Great improvement in new version,4,2023-12-01
+13,Easy to use and convenient,3,2023-11-30
+14,Worst app experience,1,2023-06-14
+15,Easy to use and convenient,5,2023-02-15
+16,Payment failed multiple times,4,2023-01-20
+17,App is very slow,4,2023-04-01
+18,Payment failed multiple times,3,2023-09-11
+19,App is very slow,3,2023-01-20
+20,Booking experience was smooth,3,2023-10-18
+21,Great improvement in new version,5,2023-05-26
+22,Great improvement in new version,2,2023-09-26
+23,Great improvement in new version,3,2023-09-16
+24,Booking experience was smooth,3,2023-04-09
+25,Great improvement in new version,3,2023-03-25
+26,App is very slow,3,2023-04-06
+27,Easy to use and convenient,2,2023-06-01
+28,Ticket cancellation is confusing,4,2023-11-09
+29,Good service and fast booking,1,2023-09-21
+30,Booking experience was smooth,2,2023-07-25
+31,Great improvement in new version,3,2023-03-13
+32,App is very slow,3,2023-05-08
+33,Easy to use and convenient,4,2023-07-16
+34,Good service and fast booking,3,2023-05-17
+35,App is very slow,3,2023-10-26
+36,Good service and fast booking,2,2023-12-01
+37,Booking experience was smooth,4,2023-02-01
+38,Payment failed multiple times,4,2023-06-07
+39,Worst app experience,1,2023-12-18
+40,Worst app experience,3,2023-11-24
+41,Easy to use and convenient,2,2023-11-11
+42,Great improvement in new version,2,2023-03-10
+43,Good service and fast booking,4,2023-08-21
+44,Great improvement in new version,5,2023-12-26
+45,Easy to use and convenient,2,2023-12-07
+46,Booking experience was smooth,5,2023-12-15
+47,Good service and fast booking,1,2023-08-17
+48,Booking experience was smooth,1,2023-10-16
+49,Easy to use and convenient,5,2023-10-08
+50,Payment failed multiple times,2,2023-10-02
+51,Great improvement in new version,1,2023-06-17
+52,Easy to use and convenient,5,2023-12-15
+53,Booking experience was smooth,5,2023-09-08
+54,App is very slow,4,2023-08-17
+55,Ticket cancellation is confusing,4,2023-03-09
+56,App is very slow,5,2023-10-16
+57,Worst app experience,1,2023-08-25
+58,Worst app experience,1,2023-07-22
+59,Booking experience was smooth,1,2023-04-22
+60,Good service and fast booking,1,2023-08-05
+61,App is very slow,1,2023-10-05
+62,App is very slow,3,2023-08-30
+63,Payment failed multiple times,2,2023-07-29
+64,Ticket cancellation is confusing,3,2023-11-25
+65,Great improvement in new version,4,2023-07-15
+66,Booking experience was smooth,5,2023-07-12
+67,Good service and fast booking,1,2023-03-10
+68,Ticket cancellation is confusing,5,2023-04-02
+69,Easy to use and convenient,1,2023-03-07
+70,Worst app experience,4,2023-01-12
+71,Ticket cancellation is confusing,5,2023-12-11
+72,Easy to use and convenient,2,2023-07-14
+73,Good service and fast booking,2,2023-08-24
+74,Easy to use and convenient,1,2023-05-22
+75,Ticket cancellation is confusing,5,2023-01-17
+76,Easy to use and convenient,2,2023-01-09
+77,Booking experience was smooth,5,2023-02-04
+78,Great improvement in new version,5,2023-01-18
+79,App is very slow,2,2023-12-11
+80,Ticket cancellation is confusing,4,2023-01-23
+81,Easy to use and convenient,1,2023-04-30
+82,Worst app experience,2,2023-03-13
+83,Good service and fast booking,5,2023-10-22
+84,Good service and fast booking,2,2023-11-03
+85,Payment failed multiple times,5,2023-06-04
+86,Ticket cancellation is confusing,3,2023-04-24
+87,App is very slow,5,2023-05-21
+88,Payment failed multiple times,4,2023-10-30
+89,Great improvement in new version,1,2023-10-12
+90,Ticket cancellation is confusing,5,2023-06-26
+91,Ticket cancellation is confusing,4,2023-06-13
+92,Worst app experience,4,2023-03-18
+93,Great improvement in new version,2,2023-04-05
+94,Worst app experience,2,2023-04-26
+95,App is very slow,5,2023-08-26
+96,Ticket cancellation is confusing,5,2023-07-31
+97,Payment failed multiple times,4,2023-09-29
+98,Worst app experience,2,2023-05-05
+99,Booking experience was smooth,4,2023-06-19
+100,Booking experience was smooth,5,2023-07-09
+101,App is very slow,3,2023-04-08
+102,App is very slow,1,2023-07-13
+103,Easy to use and convenient,4,2023-04-07
+104,Good service and fast booking,3,2023-04-17
+105,Easy to use and convenient,2,2023-01-08
+106,Great improvement in new version,2,2023-03-02
+107,Easy to use and convenient,4,2023-12-23
+108,Good service and fast booking,3,2023-05-03
+109,Great improvement in new version,5,2023-07-14
+110,Good service and fast booking,3,2023-11-29
+111,Good service and fast booking,5,2023-05-14
+112,Great improvement in new version,1,2023-09-12
+113,Good service and fast booking,2,2023-08-29
+114,Good service and fast booking,4,2023-07-09
+115,Easy to use and convenient,2,2023-01-24
+116,Worst app experience,5,2023-01-09
+117,Ticket cancellation is confusing,3,2023-10-27
+118,Easy to use and convenient,3,2023-03-20
+119,Ticket cancellation is confusing,5,2023-04-28
+120,Great improvement in new version,5,2023-05-06
+121,Good service and fast booking,3,2023-12-02
+122,Great improvement in new version,4,2023-09-08
+123,Good service and fast booking,2,2023-03-28
+124,Great improvement in new version,2,2023-03-13
+125,App is very slow,5,2023-10-05
+126,Booking experience was smooth,1,2023-01-18
+127,Ticket cancellation is confusing,2,2023-01-04
+128,Easy to use and convenient,1,2023-11-19
+129,Payment failed multiple times,1,2023-12-29
+130,Great improvement in new version,3,2023-04-22
+131,Great improvement in new version,4,2023-01-31
+132,App is very slow,5,2023-01-09
+133,Ticket cancellation is confusing,1,2023-10-10
+134,Worst app experience,5,2023-01-09
+135,App is very slow,5,2023-05-27
+136,Ticket cancellation is confusing,2,2023-12-24
+137,Booking experience was smooth,5,2023-02-24
+138,Easy to use and convenient,2,2023-03-18
+139,Worst app experience,3,2023-11-14
+140,Ticket cancellation is confusing,1,2023-05-17
+141,Ticket cancellation is confusing,4,2023-07-11
+142,Easy to use and convenient,2,2023-10-17
+143,Booking experience was smooth,1,2023-06-03
+144,Ticket cancellation is confusing,4,2023-02-17
+145,Great improvement in new version,1,2023-07-13
+146,App is very slow,2,2023-11-23
+147,Great improvement in new version,4,2023-02-12
+148,Good service and fast booking,5,2023-11-27
+149,App is very slow,2,2023-02-18
+150,Great improvement in new version,3,2023-04-19
+151,Booking experience was smooth,3,2023-01-24
+152,App is very slow,2,2023-10-06
+153,App is very slow,2,2023-06-11
+154,Payment failed multiple times,4,2023-10-28
+155,Worst app experience,2,2023-02-09
+156,Easy to use and convenient,5,2023-10-16
+157,Good service and fast booking,4,2023-07-19
+158,Booking experience was smooth,5,2023-03-13
+159,App is very slow,1,2023-06-27
+160,Easy to use and convenient,1,2023-08-12
+161,Ticket cancellation is confusing,3,2023-06-24
+162,Worst app experience,4,2023-01-16
+163,Easy to use and convenient,3,2023-09-09
+164,Ticket cancellation is confusing,4,2023-10-11
+165,Ticket cancellation is confusing,1,2023-04-06
+166,Worst app experience,2,2023-11-13
+167,Booking experience was smooth,1,2024-01-01
+168,Payment failed multiple times,4,2023-05-18
+169,Payment failed multiple times,4,2023-12-31
+170,Good service and fast booking,1,2023-06-12
+171,App is very slow,3,2023-02-16
+172,Good service and fast booking,3,2023-08-16
+173,Payment failed multiple times,1,2023-02-22
+174,Ticket cancellation is confusing,4,2023-04-06
+175,Ticket cancellation is confusing,1,2023-10-13
+176,Booking experience was smooth,3,2023-01-14
+177,Booking experience was smooth,5,2023-10-11
+178,Good service and fast booking,4,2023-11-03
+179,Worst app experience,4,2023-01-07
+180,Booking experience was smooth,5,2023-07-18
+181,Payment failed multiple times,4,2023-05-05
+182,Payment failed multiple times,3,2023-03-28
+183,Worst app experience,4,2023-06-04
+184,Booking experience was smooth,2,2023-03-16
+185,Worst app experience,4,2023-08-11
+186,Great improvement in new version,1,2023-06-03
+187,Worst app experience,2,2023-07-04
+188,Great improvement in new version,5,2023-11-17
+189,Easy to use and convenient,4,2023-11-12
+190,Payment failed multiple times,3,2023-02-24
+191,Ticket cancellation is confusing,3,2023-01-04
+192,Ticket cancellation is confusing,3,2023-11-14
+193,Good service and fast booking,4,2023-08-14
+194,Payment failed multiple times,3,2023-11-30
+195,Easy to use and convenient,4,2023-06-14
+196,Payment failed multiple times,4,2023-06-10
+197,Worst app experience,4,2023-06-13
+198,Easy to use and convenient,3,2023-10-22
+199,Worst app experience,4,2023-07-12
+200,Booking experience was smooth,5,2023-07-06
+201,Payment failed multiple times,5,2023-04-13
+202,Great improvement in new version,2,2023-01-14
+203,Worst app experience,1,2023-08-13
+204,Great improvement in new version,2,2023-07-29
+205,Worst app experience,2,2023-11-21
+206,Payment failed multiple times,4,2023-05-10
+207,Booking experience was smooth,4,2023-07-13
+208,Great improvement in new version,5,2023-11-03
+209,Ticket cancellation is confusing,5,2023-07-25
+210,Good service and fast booking,5,2023-01-19
+211,Booking experience was smooth,1,2023-11-01
+212,Good service and fast booking,2,2023-05-08
+213,App is very slow,5,2023-11-28
+214,Ticket cancellation is confusing,3,2023-11-27
+215,Booking experience was smooth,1,2023-08-09
+216,Worst app experience,2,2023-02-20
+217,Easy to use and convenient,4,2023-09-19
+218,Ticket cancellation is confusing,4,2023-07-11
+219,Payment failed multiple times,3,2023-12-14
+220,Great improvement in new version,1,2023-01-13
+221,Ticket cancellation is confusing,1,2023-06-01
+222,Payment failed multiple times,3,2023-03-01
+223,Good service and fast booking,4,2023-06-09
+224,Great improvement in new version,3,2023-04-16
+225,Booking experience was smooth,4,2023-09-01
+226,Great improvement in new version,3,2023-12-23
+227,Worst app experience,1,2023-02-04
+228,Booking experience was smooth,1,2023-12-30
+229,Booking experience was smooth,2,2023-06-25
+230,Payment failed multiple times,5,2023-05-05
+231,Good service and fast booking,5,2023-03-23
+232,Great improvement in new version,2,2023-08-07
+233,Payment failed multiple times,2,2023-07-27
+234,Ticket cancellation is confusing,4,2023-11-24
+235,Easy to use and convenient,4,2023-01-15
+236,Ticket cancellation is confusing,4,2023-10-31
+237,Easy to use and convenient,2,2023-01-03
+238,Booking experience was smooth,5,2023-05-23
+239,Payment failed multiple times,3,2023-02-22
+240,Easy to use and convenient,4,2023-06-16
+241,Worst app experience,4,2023-02-28
+242,Good service and fast booking,5,2023-09-28
+243,Ticket cancellation is confusing,5,2023-07-18
+244,Good service and fast booking,3,2023-02-28
+245,Payment failed multiple times,3,2023-08-23
+246,Booking experience was smooth,2,2023-11-11
+247,Booking experience was smooth,2,2023-06-10
+248,Booking experience was smooth,2,2023-06-06
+249,Payment failed multiple times,5,2023-07-11
+250,Ticket cancellation is confusing,5,2023-07-18
